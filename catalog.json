@@ -14,12 +14,12 @@
         "thumbnail": "images/thumbnail/original-light-thumbnail.jpg",
         "fullhd": "images/fullhd/original-light-fullhd.jpg",
         "4k": "images/4k/original-light-4k.jpg"
-      }, "dimensions": {"thumbnail":{"width":320,"height":180},"fullhd":{"width":1920,"height":1080},"4k":{"width":3840,"height":2160}},
+      },
       "darkVariants": {
         "thumbnail": "images/thumbnail/original-dark-thumbnail.jpg",
         "fullhd": "images/fullhd/original-dark-fullhd.jpg",
         "4k": "images/4k/original-dark-4k.jpg"
-      }, "darkDimensions": {"thumbnail":{"width":320,"height":180},"fullhd":{"width":1920,"height":1080},"4k":{"width":3840,"height":2160}}
+      }
     },
     {
       "id": "plage",
@@ -33,7 +33,7 @@
         "thumbnail": "images/thumbnail/plage-thumbnail.jpg",
         "fullhd": "images/fullhd/plage-fullhd.jpg",
         "4k": "images/4k/plage-4k.jpg"
-      }, "dimensions": {"thumbnail":{"width":320,"height":180},"fullhd":{"width":1920,"height":1080},"4k":{"width":3840,"height":2160}}
+      }
     },
     {
       "id": "printemps",
@@ -47,7 +47,7 @@
         "thumbnail": "images/thumbnail/printemps-thumbnail.jpg",
         "fullhd": "images/fullhd/printemps-fullhd.jpg",
         "4k": "images/4k/printemps-4k.jpg"
-      }, "dimensions": {"thumbnail":{"width":320,"height":180},"fullhd":{"width":1920,"height":1080},"4k":{"width":3840,"height":2160}}
+      }
     },
     {
       "id": "ete",
@@ -61,7 +61,7 @@
         "thumbnail": "images/thumbnail/ete-thumbnail.jpg",
         "fullhd": "images/fullhd/ete-fullhd.jpg",
         "4k": "images/4k/ete-4k.jpg"
-      }, "dimensions": {"thumbnail":{"width":320,"height":180},"fullhd":{"width":1920,"height":1080},"4k":{"width":3840,"height":2160}}
+      }
     },
     {
       "id": "automne",
@@ -75,7 +75,7 @@
         "thumbnail": "images/thumbnail/automne-thumbnail.jpg",
         "fullhd": "images/fullhd/automne-fullhd.jpg",
         "4k": "images/4k/automne-4k.jpg"
-      }, "dimensions": {"thumbnail":{"width":320,"height":180},"fullhd":{"width":1920,"height":1080},"4k":{"width":3840,"height":2160}}
+      }
     },
     {
       "id": "hiver",
@@ -89,7 +89,7 @@
         "thumbnail": "images/thumbnail/hiver-thumbnail.jpg",
         "fullhd": "images/fullhd/hiver-fullhd.jpg",
         "4k": "images/4k/hiver-4k.jpg"
-      }, "dimensions": {"thumbnail":{"width":320,"height":180},"fullhd":{"width":1920,"height":1080},"4k":{"width":3840,"height":2160}}
+      }
     },
     {
       "id": "starry",
@@ -103,7 +103,7 @@
         "thumbnail": "images/thumbnail/starry-thumbnail.jpg",
         "fullhd": "images/fullhd/starry-fullhd.jpg",
         "4k": "images/4k/starry-4k.jpg"
-      }, "dimensions": {"thumbnail":{"width":320,"height":180},"fullhd":{"width":1920,"height":1080},"4k":{"width":3840,"height":2160}}
+      }
     },
     {
       "id": "desert",
@@ -113,7 +113,7 @@
         "thumbnail": "images/thumbnail/desert-thumbnail.jpg",
         "fullhd": "images/fullhd/desert-fullhd.jpg",
         "4k": "images/4k/desert-4k.jpg"
-      }, "dimensions": {"thumbnail":{"width":320,"height":180},"fullhd":{"width":1920,"height":1080},"4k":{"width":3840,"height":2160}}
+      }
     },
     {
       "id": "volcan",
@@ -123,7 +123,7 @@
         "thumbnail": "images/thumbnail/volcan-thumbnail.jpg",
         "fullhd": "images/fullhd/volcan-fullhd.jpg",
         "4k": "images/4k/volcan-4k.jpg"
-      }, "dimensions": {"thumbnail":{"width":320,"height":180},"fullhd":{"width":1920,"height":1080},"4k":{"width":3840,"height":2160}}
+      }
     },
     {
       "id": "aurore-boreale",
@@ -133,7 +133,7 @@
         "thumbnail": "images/thumbnail/aurore-boreale-thumbnail.jpg",
         "fullhd": "images/fullhd/aurore-boreale-fullhd.jpg",
         "4k": "images/4k/aurore-boreale-4k.jpg"
-      }, "dimensions": {"thumbnail":{"width":320,"height":180},"fullhd":{"width":1920,"height":1080},"4k":{"width":3840,"height":2160}}
+      }
     },
     {
       "id": "bord-de-mer",
@@ -143,7 +143,7 @@
         "thumbnail": "images/thumbnail/cordouan-thumbnail.jpg",
         "fullhd": "images/fullhd/cordouan-fullhd.jpg",
         "4k": "images/4k/cordouan-4k.jpg"
-      }, "dimensions": {"thumbnail":{"width":320,"height":180},"fullhd":{"width":1920,"height":1080},"4k":{"width":3840,"height":2160}}
+      }
     },
     {
       "id": "bretagne",
@@ -153,7 +153,7 @@
         "thumbnail": "images/thumbnail/bretagne-thumbnail.jpg",
         "fullhd": "images/fullhd/bretagne-fullhd.jpg",
         "4k": "images/4k/bretagne-4k.jpg"
-      }, "dimensions": {"thumbnail":{"width":320,"height":180},"fullhd":{"width":1920,"height":1080},"4k":{"width":3840,"height":2160}}
+      }
     }
   ]
 }

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "formats": [
+    {"id": "thumbnail", "width": 320, "height": 180},
+    {"id": "fullhd", "width": 1920, "height": 1080},
+    {"id": "4k", "width": 3840, "height": 2160}
+  ]
+}

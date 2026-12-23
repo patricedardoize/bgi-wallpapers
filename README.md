@@ -1,6 +1,11 @@
 # BGI wallpapers
 
-Ce dépôt et ses images sont publics. `catalog.json` est l'unique catalogue des fonds statiques des applications BGI. Les applications le consultent au démarrage, toutes les cinq minutes et au retour en ligne. GitHub peut mettre jusqu'à cinq minutes à diffuser les modifications.
+Ce dépôt et ses images sont publics. Les deux endpoints statiques sont :
+
+- [`formats.json`](https://raw.githubusercontent.com/patricedardoize/bgi-wallpapers/main/formats.json) : liste des identifiants de formats et de leurs dimensions (`width`, `height`) en pixels.
+- [`catalog.json`](https://raw.githubusercontent.com/patricedardoize/bgi-wallpapers/main/catalog.json) : liste des fonds ; les clés de `variants` et `darkVariants` sont les identifiants de `formats.json` et les valeurs les chemins des images correspondantes.
+
+Les applications consultent les deux fichiers au démarrage, toutes les cinq minutes et au retour en ligne. GitHub peut mettre jusqu'à cinq minutes à diffuser les modifications.
 
 ## Ajouter un fond d'écran
 
@@ -16,16 +21,11 @@ Ce dépôt et ses images sont publics. `catalog.json` est l'unique catalogue des
 	"fullhd": "images/fullhd/montagne-fullhd.jpg",
 	"4k": "images/4k/montagne-4k.jpg"
   },
-  "dimensions": {
-    "thumbnail": {"width": 320, "height": 180},
-    "fullhd": {"width": 1920, "height": 1080},
-    "4k": {"width": 3840, "height": 2160}
-  },
   "names": {"fr": "Montagne", "en": "Mountain", "es": "Montaña"}
 }
 ```
 
-`dimensions` indique la largeur (`width`) et la hauteur (`height`) réelles en pixels de chaque fichier de `variants`. Pour une variante sombre, ajouter également `darkDimensions` pour les fichiers de `darkVariants`. Ces dimensions doivent être des entiers positifs (au plus 100 000) et correspondent aux fichiers publiés ; les applications utilisent celles de la miniature pour son aperçu. Les anciens catalogues en cache sans ces champs restent acceptés.
+Chaque fichier doit respecter les dimensions de son identifiant dans `formats.json`, y compris les variantes sombres. Les identifiants `thumbnail`, `fullhd` et `4k` sont obligatoires pour les applications actuelles ; leurs dimensions doivent rester cohérentes avec tous les fichiers correspondants. Les noms et les chemins restent inchangés pour les anciens clients.
 
 L'identifiant est unique et immuable : 1 à 64 lettres minuscules, chiffres ou tirets, commençant et finissant par une lettre ou un chiffre. Les identifiants `bing`, `custom` et ceux commençant par `remote-` sont réservés. Les trois noms sont obligatoires et limités à 100 caractères. Au maximum 100 entrées sont autorisées.
 
@@ -33,4 +33,4 @@ Pour une image différente en mode sombre, ajouter `darkFile` et `darkVariants` 
 
 Les applications récentes utilisent la miniature dans Apparence, Full HD jusqu'à 1 920 × 1 080 pixels physiques et 4K au-delà ; elles reconsidèrent le choix au déplacement ou redimensionnement de la fenêtre. Les images historiques ont été agrandies depuis des sources 1 672 × 941 : leurs fichiers 4K n'apportent pas de détail natif supplémentaire. Bing et les images personnalisées ne sont pas concernés.
 
-Retirer une entrée retire le choix au prochain rafraîchissement ; si elle était sélectionnée, le premier choix restant est sélectionné. Si le catalogue est indisponible ou invalide, les applications signalent l'erreur et conservent leur dernier catalogue valide en cache. Sans catalogue en cache, seuls Bing et les images personnalisées sont proposés. Une connexion reste nécessaire pour les images absentes du cache WebView2.
+Retirer une entrée retire le choix au prochain rafraîchissement ; si elle était sélectionnée, le premier choix restant est sélectionné. Si le catalogue ou la liste des formats est indisponible ou invalide, les applications signalent l'erreur et conservent leur dernier état valide en cache. Sans catalogue en cache, seuls Bing et les images personnalisées sont proposés. Une connexion reste nécessaire pour les images absentes du cache WebView2.
