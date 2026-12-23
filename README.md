@@ -16,9 +16,16 @@ Ce dépôt et ses images sont publics. `catalog.json` est l'unique catalogue des
 	"fullhd": "images/fullhd/montagne-fullhd.jpg",
 	"4k": "images/4k/montagne-4k.jpg"
   },
+  "dimensions": {
+    "thumbnail": {"width": 320, "height": 180},
+    "fullhd": {"width": 1920, "height": 1080},
+    "4k": {"width": 3840, "height": 2160}
+  },
   "names": {"fr": "Montagne", "en": "Mountain", "es": "Montaña"}
 }
 ```
+
+`dimensions` indique la largeur (`width`) et la hauteur (`height`) réelles en pixels de chaque fichier de `variants`. Pour une variante sombre, ajouter également `darkDimensions` pour les fichiers de `darkVariants`. Ces dimensions doivent être des entiers positifs (au plus 100 000) et correspondent aux fichiers publiés ; les applications utilisent celles de la miniature pour son aperçu. Les anciens catalogues en cache sans ces champs restent acceptés.
 
 L'identifiant est unique et immuable : 1 à 64 lettres minuscules, chiffres ou tirets, commençant et finissant par une lettre ou un chiffre. Les identifiants `bing`, `custom` et ceux commençant par `remote-` sont réservés. Les trois noms sont obligatoires et limités à 100 caractères. Au maximum 100 entrées sont autorisées.
 
