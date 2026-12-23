@@ -137,12 +137,12 @@
     },
     {
       "id": "bord-de-mer",
-      "file": "images/4k/bord-de-mer-4k.jpg",
+      "file": "images/4k/cordouan-4k.jpg",
       "names": {"fr": "Bord de mer", "en": "Seaside", "es": "Costa"},
       "variants": {
-        "thumbnail": "images/thumbnail/bord-de-mer-thumbnail.jpg",
-        "fullhd": "images/fullhd/bord-de-mer-fullhd.jpg",
-        "4k": "images/4k/bord-de-mer-4k.jpg"
+        "thumbnail": "images/thumbnail/cordouan-thumbnail.jpg",
+        "fullhd": "images/fullhd/cordouan-fullhd.jpg",
+        "4k": "images/4k/cordouan-4k.jpg"
       }
     },
     {
