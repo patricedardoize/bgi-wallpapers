@@ -1,4 +1,12 @@
 {
   "version": 1,
-  "wallpapers": []
+  "wallpapers": [
+    {"id":"original", "file":"original-light.png", "darkFile":"original-dark.png", "names":{"fr":"Aquatique", "en":"Aquatic", "es":"Acuático"}},
+    {"id":"plage", "file":"plage.png", "names":{"fr":"Plage", "en":"Beach", "es":"Playa"}},
+    {"id":"printemps", "file":"printemps.png", "names":{"fr":"Printemps", "en":"Spring", "es":"Primavera"}},
+    {"id":"ete", "file":"ete.png", "names":{"fr":"Été", "en":"Summer", "es":"Verano"}},
+    {"id":"automne", "file":"automne.png", "names":{"fr":"Automne", "en":"Autumn", "es":"Otoño"}},
+    {"id":"hiver", "file":"hiver.png", "names":{"fr":"Hiver", "en":"Winter", "es":"Invierno"}},
+    {"id":"starry", "file":"starry.png", "names":{"fr":"Nuit étoilée", "en":"Starry night", "es":"Noche estrellada"}}
+  ]
 }
