@@ -104,6 +104,56 @@
         "fullhd": "images/fullhd/starry-fullhd.jpg",
         "4k": "images/4k/starry-4k.jpg"
       }
+    },
+    {
+      "id": "desert",
+      "file": "images/4k/desert-4k.png",
+      "names": {"fr": "Désert", "en": "Desert", "es": "Desierto"},
+      "variants": {
+        "thumbnail": "images/thumbnail/desert-thumbnail.jpg",
+        "fullhd": "images/fullhd/desert-fullhd.jpg",
+        "4k": "images/4k/desert-4k.png"
+      }
+    },
+    {
+      "id": "volcan",
+      "file": "images/4k/volcan-4k.png",
+      "names": {"fr": "Volcan", "en": "Volcano", "es": "Volcán"},
+      "variants": {
+        "thumbnail": "images/thumbnail/volcan-thumbnail.jpg",
+        "fullhd": "images/fullhd/volcan-fullhd.jpg",
+        "4k": "images/4k/volcan-4k.png"
+      }
+    },
+    {
+      "id": "aurore-boreale",
+      "file": "images/4k/aurore-boreale-4k.png",
+      "names": {"fr": "Aurore boréale", "en": "Northern lights", "es": "Aurora boreal"},
+      "variants": {
+        "thumbnail": "images/thumbnail/aurore-boreale-thumbnail.jpg",
+        "fullhd": "images/fullhd/aurore-boreale-fullhd.jpg",
+        "4k": "images/4k/aurore-boreale-4k.png"
+      }
+    },
+    {
+      "id": "bord-de-mer",
+      "file": "images/4k/bord-de-mer-4k.png",
+      "names": {"fr": "Bord de mer", "en": "Seaside", "es": "Costa"},
+      "variants": {
+        "thumbnail": "images/thumbnail/bord-de-mer-thumbnail.jpg",
+        "fullhd": "images/fullhd/bord-de-mer-fullhd.jpg",
+        "4k": "images/4k/bord-de-mer-4k.png"
+      }
+    },
+    {
+      "id": "bretagne",
+      "file": "images/4k/bretagne-4k.png",
+      "names": {"fr": "Bretagne", "en": "Brittany", "es": "Bretaña"},
+      "variants": {
+        "thumbnail": "images/thumbnail/bretagne-thumbnail.jpg",
+        "fullhd": "images/fullhd/bretagne-fullhd.jpg",
+        "4k": "images/4k/bretagne-4k.png"
+      }
     }
   ]
 }
