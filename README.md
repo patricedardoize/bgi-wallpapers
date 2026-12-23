@@ -9,23 +9,23 @@ Les applications consultent les deux fichiers au démarrage, toutes les cinq min
 
 ## Ajouter un fond d'écran
 
-1. Publier sur `main` trois images au format PNG, JPG, JPEG ou WebP : une miniature 320 × 180 dans `images/thumbnail`, une Full HD 1 920 × 1 080 dans `images/fullhd` et une 4K 3 840 × 2 160 dans `images/4k`. Les sources historiques sont conservées dans `images/original`. Utiliser uniquement des lettres minuscules, chiffres, tirets et points dans les noms. Fournir également les trois tailles pour toute variante sombre.
+1. Publier sur `main` trois images au format WebP : une miniature 320 × 180 dans `images/thumbnail`, une Full HD 1 920 × 1 080 dans `images/fullhd` et une 4K 3 840 × 2 160 dans `images/4k`. Conserver les sources dans `images/original`. Utiliser uniquement des lettres minuscules, chiffres, tirets et points dans les noms. Fournir également les trois tailles pour toute variante sombre.
 2. Ajouter une entrée dans `catalog.json`, en conservant les autres entrées :
 
 ```json
 {
   "id": "montagne",
-  "file": "images/fullhd/montagne-fullhd.jpg",
+  "file": "images/fullhd/montagne-fullhd.webp",
   "variants": {
-	"thumbnail": "images/thumbnail/montagne-thumbnail.jpg",
-	"fullhd": "images/fullhd/montagne-fullhd.jpg",
-	"4k": "images/4k/montagne-4k.jpg"
+	"thumbnail": "images/thumbnail/montagne-thumbnail.webp",
+	"fullhd": "images/fullhd/montagne-fullhd.webp",
+	"4k": "images/4k/montagne-4k.webp"
   },
   "names": {"fr": "Montagne", "en": "Mountain", "es": "Montaña"}
 }
 ```
 
-Chaque fichier doit respecter les dimensions de son identifiant dans `formats.json`, y compris les variantes sombres. Les identifiants `thumbnail`, `fullhd` et `4k` sont obligatoires pour les applications actuelles ; leurs dimensions doivent rester cohérentes avec tous les fichiers correspondants. Les noms et les chemins restent inchangés pour les anciens clients.
+Chaque fichier doit respecter les dimensions de son identifiant dans `formats.json`, y compris les variantes sombres. Les identifiants `thumbnail`, `fullhd` et `4k` sont obligatoires pour les applications actuelles ; leurs dimensions doivent rester cohérentes avec tous les fichiers correspondants. Les applications doivent accepter les images WebP.
 
 L'identifiant est unique et immuable : 1 à 64 lettres minuscules, chiffres ou tirets, commençant et finissant par une lettre ou un chiffre. Les identifiants `bing`, `custom` et ceux commençant par `remote-` sont réservés. Les trois noms sont obligatoires et limités à 100 caractères. Au maximum 100 entrées sont autorisées.
 

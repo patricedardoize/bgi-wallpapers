@@ -11,14 +11,14 @@
         "es": "Acuático"
       },
       "variants": {
-        "thumbnail": "images/thumbnail/original-light-thumbnail.jpg",
-        "fullhd": "images/fullhd/original-light-fullhd.jpg",
-        "4k": "images/4k/original-light-4k.jpg"
+        "thumbnail": "images/thumbnail/original-light-thumbnail.webp",
+        "fullhd": "images/fullhd/original-light-fullhd.webp",
+        "4k": "images/4k/original-light-4k.webp"
       },
       "darkVariants": {
-        "thumbnail": "images/thumbnail/original-dark-thumbnail.jpg",
-        "fullhd": "images/fullhd/original-dark-fullhd.jpg",
-        "4k": "images/4k/original-dark-4k.jpg"
+        "thumbnail": "images/thumbnail/original-dark-thumbnail.webp",
+        "fullhd": "images/fullhd/original-dark-fullhd.webp",
+        "4k": "images/4k/original-dark-4k.webp"
       }
     },
     {
@@ -30,9 +30,9 @@
         "es": "Playa"
       },
       "variants": {
-        "thumbnail": "images/thumbnail/plage-thumbnail.jpg",
-        "fullhd": "images/fullhd/plage-fullhd.jpg",
-        "4k": "images/4k/plage-4k.jpg"
+        "thumbnail": "images/thumbnail/plage-thumbnail.webp",
+        "fullhd": "images/fullhd/plage-fullhd.webp",
+        "4k": "images/4k/plage-4k.webp"
       }
     },
     {
@@ -44,9 +44,9 @@
         "es": "Primavera"
       },
       "variants": {
-        "thumbnail": "images/thumbnail/printemps-thumbnail.jpg",
-        "fullhd": "images/fullhd/printemps-fullhd.jpg",
-        "4k": "images/4k/printemps-4k.jpg"
+        "thumbnail": "images/thumbnail/printemps-thumbnail.webp",
+        "fullhd": "images/fullhd/printemps-fullhd.webp",
+        "4k": "images/4k/printemps-4k.webp"
       }
     },
     {
@@ -58,9 +58,9 @@
         "es": "Verano"
       },
       "variants": {
-        "thumbnail": "images/thumbnail/ete-thumbnail.jpg",
-        "fullhd": "images/fullhd/ete-fullhd.jpg",
-        "4k": "images/4k/ete-4k.jpg"
+        "thumbnail": "images/thumbnail/ete-thumbnail.webp",
+        "fullhd": "images/fullhd/ete-fullhd.webp",
+        "4k": "images/4k/ete-4k.webp"
       }
     },
     {
@@ -72,9 +72,9 @@
         "es": "Otoño"
       },
       "variants": {
-        "thumbnail": "images/thumbnail/automne-thumbnail.jpg",
-        "fullhd": "images/fullhd/automne-fullhd.jpg",
-        "4k": "images/4k/automne-4k.jpg"
+        "thumbnail": "images/thumbnail/automne-thumbnail.webp",
+        "fullhd": "images/fullhd/automne-fullhd.webp",
+        "4k": "images/4k/automne-4k.webp"
       }
     },
     {
@@ -86,9 +86,9 @@
         "es": "Invierno"
       },
       "variants": {
-        "thumbnail": "images/thumbnail/hiver-thumbnail.jpg",
-        "fullhd": "images/fullhd/hiver-fullhd.jpg",
-        "4k": "images/4k/hiver-4k.jpg"
+        "thumbnail": "images/thumbnail/hiver-thumbnail.webp",
+        "fullhd": "images/fullhd/hiver-fullhd.webp",
+        "4k": "images/4k/hiver-4k.webp"
       }
     },
     {
@@ -100,59 +100,59 @@
         "es": "Noche estrellada"
       },
       "variants": {
-        "thumbnail": "images/thumbnail/starry-thumbnail.jpg",
-        "fullhd": "images/fullhd/starry-fullhd.jpg",
-        "4k": "images/4k/starry-4k.jpg"
+        "thumbnail": "images/thumbnail/starry-thumbnail.webp",
+        "fullhd": "images/fullhd/starry-fullhd.webp",
+        "4k": "images/4k/starry-4k.webp"
       }
     },
     {
       "id": "desert",
-      "file": "images/4k/desert-4k.jpg",
+      "file": "images/4k/desert-4k.webp",
       "names": {"fr": "Désert", "en": "Desert", "es": "Desierto"},
       "variants": {
-        "thumbnail": "images/thumbnail/desert-thumbnail.jpg",
-        "fullhd": "images/fullhd/desert-fullhd.jpg",
-        "4k": "images/4k/desert-4k.jpg"
+        "thumbnail": "images/thumbnail/desert-thumbnail.webp",
+        "fullhd": "images/fullhd/desert-fullhd.webp",
+        "4k": "images/4k/desert-4k.webp"
       }
     },
     {
       "id": "volcan",
-      "file": "images/4k/volcan-4k.jpg",
+      "file": "images/4k/volcan-4k.webp",
       "names": {"fr": "Volcan", "en": "Volcano", "es": "Volcán"},
       "variants": {
-        "thumbnail": "images/thumbnail/volcan-thumbnail.jpg",
-        "fullhd": "images/fullhd/volcan-fullhd.jpg",
-        "4k": "images/4k/volcan-4k.jpg"
+        "thumbnail": "images/thumbnail/volcan-thumbnail.webp",
+        "fullhd": "images/fullhd/volcan-fullhd.webp",
+        "4k": "images/4k/volcan-4k.webp"
       }
     },
     {
       "id": "aurore-boreale",
-      "file": "images/4k/aurore-boreale-4k.jpg",
+      "file": "images/4k/aurore-boreale-4k.webp",
       "names": {"fr": "Aurore boréale", "en": "Northern lights", "es": "Aurora boreal"},
       "variants": {
-        "thumbnail": "images/thumbnail/aurore-boreale-thumbnail.jpg",
-        "fullhd": "images/fullhd/aurore-boreale-fullhd.jpg",
-        "4k": "images/4k/aurore-boreale-4k.jpg"
+        "thumbnail": "images/thumbnail/aurore-boreale-thumbnail.webp",
+        "fullhd": "images/fullhd/aurore-boreale-fullhd.webp",
+        "4k": "images/4k/aurore-boreale-4k.webp"
       }
     },
     {
       "id": "bord-de-mer",
-      "file": "images/4k/cordouan-4k.jpg",
+      "file": "images/4k/cordouan-4k.webp",
       "names": {"fr": "Bord de mer", "en": "Seaside", "es": "Costa"},
       "variants": {
-        "thumbnail": "images/thumbnail/cordouan-thumbnail.jpg",
-        "fullhd": "images/fullhd/cordouan-fullhd.jpg",
-        "4k": "images/4k/cordouan-4k.jpg"
+        "thumbnail": "images/thumbnail/cordouan-thumbnail.webp",
+        "fullhd": "images/fullhd/cordouan-fullhd.webp",
+        "4k": "images/4k/cordouan-4k.webp"
       }
     },
     {
       "id": "bretagne",
-      "file": "images/4k/bretagne-4k.jpg",
+      "file": "images/4k/bretagne-4k.webp",
       "names": {"fr": "Bretagne", "en": "Brittany", "es": "Bretaña"},
       "variants": {
-        "thumbnail": "images/thumbnail/bretagne-thumbnail.jpg",
-        "fullhd": "images/fullhd/bretagne-fullhd.jpg",
-        "4k": "images/4k/bretagne-4k.jpg"
+        "thumbnail": "images/thumbnail/bretagne-thumbnail.webp",
+        "fullhd": "images/fullhd/bretagne-fullhd.webp",
+        "4k": "images/4k/bretagne-4k.webp"
       }
     }
   ]
