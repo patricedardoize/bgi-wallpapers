@@ -1,12 +1,109 @@
 {
   "version": 1,
   "wallpapers": [
-    {"id":"original", "file":"original-light.png", "darkFile":"original-dark.png", "names":{"fr":"Aquatique", "en":"Aquatic", "es":"Acuático"}},
-    {"id":"plage", "file":"plage.png", "names":{"fr":"Plage", "en":"Beach", "es":"Playa"}},
-    {"id":"printemps", "file":"printemps.png", "names":{"fr":"Printemps", "en":"Spring", "es":"Primavera"}},
-    {"id":"ete", "file":"ete.png", "names":{"fr":"Été", "en":"Summer", "es":"Verano"}},
-    {"id":"automne", "file":"automne.png", "names":{"fr":"Automne", "en":"Autumn", "es":"Otoño"}},
-    {"id":"hiver", "file":"hiver.png", "names":{"fr":"Hiver", "en":"Winter", "es":"Invierno"}},
-    {"id":"starry", "file":"starry.png", "names":{"fr":"Nuit étoilée", "en":"Starry night", "es":"Noche estrellada"}}
+    {
+      "id": "original",
+      "file": "original-light.png",
+      "darkFile": "original-dark.png",
+      "names": {
+        "fr": "Aquatique",
+        "en": "Aquatic",
+        "es": "Acuático"
+      },
+      "variants": {
+        "thumbnail": "original-light-thumbnail.jpg",
+        "fullhd": "original-light-fullhd.jpg",
+        "4k": "original-light-4k.jpg"
+      },
+      "darkVariants": {
+        "thumbnail": "original-dark-thumbnail.jpg",
+        "fullhd": "original-dark-fullhd.jpg",
+        "4k": "original-dark-4k.jpg"
+      }
+    },
+    {
+      "id": "plage",
+      "file": "plage.png",
+      "names": {
+        "fr": "Plage",
+        "en": "Beach",
+        "es": "Playa"
+      },
+      "variants": {
+        "thumbnail": "plage-thumbnail.jpg",
+        "fullhd": "plage-fullhd.jpg",
+        "4k": "plage-4k.jpg"
+      }
+    },
+    {
+      "id": "printemps",
+      "file": "printemps.png",
+      "names": {
+        "fr": "Printemps",
+        "en": "Spring",
+        "es": "Primavera"
+      },
+      "variants": {
+        "thumbnail": "printemps-thumbnail.jpg",
+        "fullhd": "printemps-fullhd.jpg",
+        "4k": "printemps-4k.jpg"
+      }
+    },
+    {
+      "id": "ete",
+      "file": "ete.png",
+      "names": {
+        "fr": "Été",
+        "en": "Summer",
+        "es": "Verano"
+      },
+      "variants": {
+        "thumbnail": "ete-thumbnail.jpg",
+        "fullhd": "ete-fullhd.jpg",
+        "4k": "ete-4k.jpg"
+      }
+    },
+    {
+      "id": "automne",
+      "file": "automne.png",
+      "names": {
+        "fr": "Automne",
+        "en": "Autumn",
+        "es": "Otoño"
+      },
+      "variants": {
+        "thumbnail": "automne-thumbnail.jpg",
+        "fullhd": "automne-fullhd.jpg",
+        "4k": "automne-4k.jpg"
+      }
+    },
+    {
+      "id": "hiver",
+      "file": "hiver.png",
+      "names": {
+        "fr": "Hiver",
+        "en": "Winter",
+        "es": "Invierno"
+      },
+      "variants": {
+        "thumbnail": "hiver-thumbnail.jpg",
+        "fullhd": "hiver-fullhd.jpg",
+        "4k": "hiver-4k.jpg"
+      }
+    },
+    {
+      "id": "starry",
+      "file": "starry.png",
+      "names": {
+        "fr": "Nuit étoilée",
+        "en": "Starry night",
+        "es": "Noche estrellada"
+      },
+      "variants": {
+        "thumbnail": "starry-thumbnail.jpg",
+        "fullhd": "starry-fullhd.jpg",
+        "4k": "starry-4k.jpg"
+      }
+    }
   ]
 }
